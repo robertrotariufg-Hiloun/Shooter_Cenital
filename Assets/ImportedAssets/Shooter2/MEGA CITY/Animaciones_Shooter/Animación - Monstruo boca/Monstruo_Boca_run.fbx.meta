@@ -1,0 +1,322 @@
+fileFormatVersion: 2
+guid: 2ff33d1dcdafc914eb0d2bf902820d8c
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Take 001' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Monstruo_Boca_versionfinal_3_0:Jaw_T' has
+      translation animation that will be discarded.\n\t'Monstruo_Boca_versionfinal_3_0:Jaw_B'
+      has translation animation that will be discarded.\n\t'Monstruo_Boca_versionfinal_3_0:Fie_Whore_R'
+      has translation animation that will be discarded.\n\t'Monstruo_Boca_versionfinal_3_0:Fie_Whore_L'
+      has translation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Run
+      takeName: Take 001
+      internalID: 1827226128182048838
+      firstFrame: 40
+      lastFrame: 70
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 40
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Monstruo_Boca_run(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:cuerpo
+      parentName: Monstruo_Boca_run(Clone)
+      position: {x: -0, y: -0.030343382, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Root
+      parentName: Monstruo_Boca_run(Clone)
+      position: {x: -0.00022235666, y: 0.45074573, z: 0.021468043}
+      rotation: {x: 0.21527809, y: 0.9765528, z: 0.000000011368566, w: 0.000000002506166}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Monstruo_Boca_versionfinal_3_0:Backbone
+      parentName: Monstruo_Boca_versionfinal_3_0:Root
+      position: {x: 0.19383834, y: 0.41649595, z: -0.24269538}
+      rotation: {x: 0.5358634, y: -0.8443047, z: -0.000000013419725, w: 0.000000009829009}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Neck
+      parentName: Monstruo_Boca_versionfinal_3_0:Backbone
+      position: {x: -0.46210828, y: -0.0009838531, z: -0.20524952}
+      rotation: {x: -0.72641844, y: 0.086872876, z: 0.07703692, w: 0.6773734}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Head
+      parentName: Monstruo_Boca_versionfinal_3_0:Neck
+      position: {x: -0.25468466, y: 2.6645352e-17, z: 2.6645352e-17}
+      rotation: {x: 0.03797108, y: -0.013161429, z: 0.10113427, w: 0.9940608}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Hair
+      parentName: Monstruo_Boca_versionfinal_3_0:Head
+      position: {x: -0.4241731, y: 0.11364587, z: -0.0013176841}
+      rotation: {x: 0.3968519, y: -0.581008, z: 0.36320242, w: 0.61075556}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Mouth
+      parentName: Monstruo_Boca_versionfinal_3_0:Head
+      position: {x: 0.15741423, y: -0.24472253, z: 0.0015367323}
+      rotation: {x: -0.0042707506, y: 0.002479634, z: 0.090856776, w: 0.9958517}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Jaw_T
+      parentName: Monstruo_Boca_versionfinal_3_0:Mouth
+      position: {x: -0.6972027, y: 0.07150893, z: -0.012436326}
+      rotation: {x: 0.6732264, y: -0.21625513, z: -0.21315038, w: 0.6742158}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Jaw_B
+      parentName: Monstruo_Boca_versionfinal_3_0:Mouth
+      position: {x: 0.013610586, y: -0.666653, z: -0.024689423}
+      rotation: {x: 0.000000058673315, y: -0.00000001117587, z: 0.000000024951984, w: 1}
+      scale: {x: 1.0000001, y: 0.99999976, z: 1.0000002}
+    - name: Monstruo_Boca_versionfinal_3_0:Shoulder_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Neck
+      position: {x: -0.09004148, y: 0.034259196, z: 0.4171557}
+      rotation: {x: -0.39868182, y: 0.55373293, z: 0.42600393, w: 0.5940988}
+      scale: {x: 1.0000002, y: 1, z: 1.0000005}
+    - name: Monstruo_Boca_versionfinal_3_0:Elbow_1_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Shoulder_R
+      position: {x: -0.8666811, y: 2.7383887e-16, z: 0.05009344}
+      rotation: {x: -0.000000029802322, y: -0, z: 0.017664135, w: 0.9998441}
+      scale: {x: 1.0000007, y: 1, z: 1.0000007}
+    - name: Monstruo_Boca_versionfinal_3_0:Elbow_2_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Elbow_1_R
+      position: {x: -0.7362083, y: -1.5650788e-15, z: 1.2278275e-16}
+      rotation: {x: 0.00000004522642, y: 0.000000029798171, z: -0.026510876, w: 0.9996486}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Doll_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Elbow_2_R
+      position: {x: -0.53350055, y: 0.0016162691, z: 5.5084e-17}
+      rotation: {x: 0.00023799248, y: -0.037121147, z: 0.0064054322, w: 0.9992902}
+      scale: {x: 1.0000008, y: 0.9999999, z: 1.0000005}
+    - name: Monstruo_Boca_versionfinal_3_0:Hand_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Doll_R
+      position: {x: -0.19366299, y: 2.9165467e-16, z: -6.217249e-17}
+      rotation: {x: 0.00000001971784, y: 0.47745305, z: 0.000000019565045, w: 0.8786573}
+      scale: {x: 1.0000005, y: 1, z: 1.0000004}
+    - name: Monstruo_Boca_versionfinal_3_0:Pinkies_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Hand_R
+      position: {x: -0.12485223, y: 5.4023116e-16, z: -7.798497e-17}
+      rotation: {x: 0.021829318, y: -0.4182224, z: -0.038823314, w: 0.90725213}
+      scale: {x: 1.0000001, y: 1, z: 1.0000005}
+    - name: Monstruo_Boca_versionfinal_3_0:Nail_1_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Pinkies_R
+      position: {x: -0.3336321, y: -0.08645226, z: 6.366678e-16}
+      rotation: {x: 0.031774014, y: -0.032308035, z: -0.70047, w: 0.7122418}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: Monstruo_Boca_versionfinal_3_0:Index_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Hand_R
+      position: {x: 0.022957318, y: 0.06260984, z: -0.121498056}
+      rotation: {x: 0.009302927, y: -0.49273586, z: -0.0237703, w: 0.86980444}
+      scale: {x: 1.0000005, y: 1, z: 1.0000005}
+    - name: Monstruo_Boca_versionfinal_3_0:Nail_2_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Index_R
+      position: {x: -0.42383993, y: -0.07979638, z: -0.0004783523}
+      rotation: {x: 0.000000084562465, y: 0.51225996, z: -0.000000082474095, w: 0.8588305}
+      scale: {x: 1.0000006, y: 1, z: 1.0000008}
+    - name: Monstruo_Boca_versionfinal_3_0:Shoulder_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Neck
+      position: {x: -0.0771656, y: 0.09130735, z: -0.41120303}
+      rotation: {x: -0.59120315, y: -0.43151835, z: 0.55630386, w: -0.39344236}
+      scale: {x: 1.0000002, y: 1, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Elbow_1_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Shoulder_L
+      position: {x: 0.8666767, y: -0.0000061193787, z: -0.05009343}
+      rotation: {x: -0.000000014901161, y: -0, z: 0.01766418, w: 0.9998441}
+      scale: {x: 1.0000005, y: 1.0000004, z: 0.99999994}
+    - name: Monstruo_Boca_versionfinal_3_0:Elbow_2_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Elbow_1_L
+      position: {x: 0.7362168, y: -0.0000014733928, z: 0.00000070884306}
+      rotation: {x: -2.6147434e-10, y: -0.000000014503761, z: -0.026510848, w: 0.9996486}
+      scale: {x: 1.0000008, y: 1.0000008, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Ioll_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Elbow_2_L
+      position: {x: 0.53349465, y: -0.001609848, z: -0.0000010031159}
+      rotation: {x: 0.00023794547, y: -0.037121158, z: 0.00640545, w: 0.9992902}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Hand_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Ioll_L
+      position: {x: 0.19366238, y: 0.00000025896523, z: 0.00000037540647}
+      rotation: {x: 0.000000058556886, y: 0.47745305, z: -0.000000026142507, w: 0.8786573}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Pinkies_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Hand_L
+      position: {x: 0.124853425, y: -0.0000030025415, z: 0.0000015377736}
+      rotation: {x: 0.021828555, y: -0.4182238, z: -0.03882043, w: 0.90725154}
+      scale: {x: 0.99999917, y: 0.9999999, z: 1.0000007}
+    - name: Monstruo_Boca_versionfinal_3_0:Nail_1_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Pinkies_L
+      position: {x: 0.33362815, y: 0.086448535, z: 0.0000003735655}
+      rotation: {x: 0.031774033, y: -0.032308064, z: -0.70047015, w: 0.7122417}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Index_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Hand_L
+      position: {x: -0.0229565, y: -0.06261289, z: 0.12149896}
+      rotation: {x: 0.009303734, y: -0.49273783, z: -0.023771115, w: 0.8698033}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000007}
+    - name: Monstruo_Boca_versionfinal_3_0:Nail_2_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Index_L
+      position: {x: 0.42384398, y: 0.079801545, z: 0.0004778674}
+      rotation: {x: 0.00000006142128, y: 0.5122597, z: -0.00000006700321, w: 0.85883063}
+      scale: {x: 1, y: 1.0000001, z: 1.0000002}
+    - name: Monstruo_Boca_versionfinal_3_0:Hip_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Root
+      position: {x: -0.17753309, y: 0.07591784, z: 0.021468183}
+      rotation: {x: -0.6017086, y: -0.3714119, z: 0.3714118, w: 0.60170865}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Knee_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Hip_R
+      position: {x: -0.26261947, y: -0.0009131339, z: 0.0032502702}
+      rotation: {x: -0.000000029802322, y: -0.0037802607, z: 0.000000074505806, w: 0.99999285}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Foot_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Knee_R
+      position: {x: -0.1573273, y: -0.03926476, z: 0.0015971778}
+      rotation: {x: -0.006034159, y: 0.6994454, z: -0.0061871237, w: 0.7146338}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000001}
+    - name: Monstruo_Boca_versionfinal_3_0:Fie_Whore_R
+      parentName: Monstruo_Boca_versionfinal_3_0:Foot_R
+      position: {x: -0.12671474, y: 0.3007568, z: -0.038742386}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.99999976}
+    - name: Monstruo_Boca_versionfinal_3_0:Hip_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Root
+      position: {x: 0.17268606, y: -0.08637839, z: 0.021467932}
+      rotation: {x: -0.3897725, y: 0.58998084, z: 0.58998084, w: -0.38977262}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.9999998}
+    - name: Monstruo_Boca_versionfinal_3_0:Knee_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Hip_L
+      position: {x: 0.26261976, y: 0.000913, z: -0.0032499395}
+      rotation: {x: 0.00000010430813, y: -0.0037802309, z: -0.000000074505806, w: 0.99999285}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Monstruo_Boca_versionfinal_3_0:Foot_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Knee_L
+      position: {x: 0.15732734, y: 0.039265, z: -0.0015966451}
+      rotation: {x: -0.009681962, y: 0.69940424, z: -0.009927178, w: 0.71459186}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: Monstruo_Boca_versionfinal_3_0:Fie_Whore_L
+      parentName: Monstruo_Boca_versionfinal_3_0:Foot_L
+      position: {x: 0.12014333, y: -0.2771886, z: -0.0135490615}
+      rotation: {x: -0.000000020765212, y: -0, z: 0.000000021377193, w: 1}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: Monstruo_Boca_versionfinal_3_0:Root
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

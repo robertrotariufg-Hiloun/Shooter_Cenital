@@ -1,0 +1,421 @@
+fileFormatVersion: 2
+guid: 3b533607c44786448aed0337c3196e9b
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PJ_PJ_New_Textura_PJ
+    second: {fileID: 2100000, guid: 6c8c3b99d2cd83a42a980b2612683a93, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Running
+      takeName: Take 001
+      internalID: 1827226128182048838
+      firstFrame: 0
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Anim_cientf_run (2)(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PJ_Mesh
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: -0, y: 0.0067926394, z: -0.110159755}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Leg_L
+      parentName: PJ:PJ_Mesh
+      position: {x: -0, y: -0.0067926394, z: 0.110159755}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Leg_R
+      parentName: PJ:PJ_Mesh
+      position: {x: -0, y: -0.0067926394, z: 0.110159755}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Body
+      parentName: PJ:PJ_Mesh
+      position: {x: -0, y: -0.0067926394, z: 0.110159755}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Sombreros
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: 0.0003516388, y: 0.021626161, z: -0.14559974}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Sombrero0
+      parentName: PJ:Sombreros
+      position: {x: -0.0800285, y: 2.1789577, z: -0.061483573}
+      rotation: {x: -0.097770624, y: 0.11042879, z: 0.010916741, w: 0.9890032}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:ikHandleDer
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: 0.25759113, y: 0.115820155, z: -0.42675975}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:ikHandleIzq
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: -0.25759098, y: 0.056994062, z: 0.18905056}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Main
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: -0.0003516364, y: 0, z: 0.031575844}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PieIzq
+      parentName: PJ:Main
+      position: {x: -0.23660335, y: 0.070653796, z: 0.15502799}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PoleVectorIzq
+      parentName: PJ:PieIzq
+      position: {x: -1.4210854e-16, y: 0.10369465, z: 0.51320016}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PuntaPieIzq
+      parentName: PJ:PieIzq
+      position: {x: -0.003475546, y: -0.011374198, z: 0.28477696}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PieDer
+      parentName: PJ:Main
+      position: {x: 0.23730628, y: 0.1294799, z: -0.46078226}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PoleVectorDer
+      parentName: PJ:PieDer
+      position: {x: 7.105427e-17, y: 0.10369465, z: 0.51320016}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:PuntaPieDer
+      parentName: PJ:PieDer
+      position: {x: 0.005454374, y: -0.011374202, z: 0.28477693}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Root
+      parentName: PJ:Main
+      position: {x: 0.0003516364, y: 0.61433345, z: 0.1099837}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Cadera
+      parentName: PJ:Root
+      position: {x: -0.0037905034, y: 0.29783162, z: 2.2191658e-17}
+      rotation: {x: 0, y: 0.4409117, z: -0, w: 0.89755046}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz1Der
+      parentName: PJ:Cadera
+      position: {x: 0.42261058, y: 0.453288, z: -0.049973477}
+      rotation: {x: -0.4564634, y: -0.049347326, z: -0.21265608, w: 0.8625447}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz2Der
+      parentName: PJ:Braz1Der
+      position: {x: 0.36020252, y: -0.02646628, z: -0.0023535197}
+      rotation: {x: 0, y: -0, z: -0.6868231, w: 0.7268246}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz3Der
+      parentName: PJ:Braz2Der
+      position: {x: 0.295259, y: -0.06314, z: -0.0016622999}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz4Der
+      parentName: PJ:Braz3Der
+      position: {x: 0.22171, y: -0.04763, z: -0.0010769999}
+      rotation: {x: -0.015165673, y: -0.08921865, z: -0.16689178, w: 0.98181325}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:ManoDer
+      parentName: PJ:Braz4Der
+      position: {x: 0.25257, y: -0.069180004, z: -0.0010499}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:DedoDer
+      parentName: PJ:Braz4Der
+      position: {x: 0.12513, y: -0.15089999, z: 0.0008631}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Cabeza
+      parentName: PJ:Cadera
+      position: {x: 0.005502837, y: 0.42096698, z: 1.05481436e-16}
+      rotation: {x: -0.092567384, y: -0.33694762, z: -0.03330988, w: 0.9363696}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:ZipperControl
+      parentName: PJ:Cabeza
+      position: {x: -0.001712333, y: 0.6821693, z: -0.084799945}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz1Izq
+      parentName: PJ:Cadera
+      position: {x: -0.41432586, y: 0.45329168, z: -0.049973503}
+      rotation: {x: -0.524666, y: -0.18733485, z: 0.4831947, w: 0.6753918}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz2Izq
+      parentName: PJ:Braz1Izq
+      position: {x: -0.360203, y: -0.02647, z: -0.0023534999}
+      rotation: {x: 0, y: 0, z: 0.5425631, w: 0.84001505}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz3Izq
+      parentName: PJ:Braz2Izq
+      position: {x: -0.295259, y: -0.06314, z: -0.0016622999}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Braz4Izq
+      parentName: PJ:Braz3Izq
+      position: {x: -0.22171, y: -0.04763, z: -0.0010769999}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:ManoIzq
+      parentName: PJ:Braz4Izq
+      position: {x: -0.25257, y: -0.069180004, z: -0.0010499}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:DedoIzq
+      parentName: PJ:Braz4Izq
+      position: {x: -0.12513, y: -0.15089999, z: 0.0008631}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PJ:Root
+      parentName: Anim_cientf_run (2)(Clone)
+      position: {x: -2.109219e-17, y: 0.71436775, z: 0}
+      rotation: {x: 0.35503602, y: 0.78702295, z: -0.4598945, w: -0.2074642}
+      scale: {x: 1.0000007, y: 1.0000002, z: 1.0000005}
+    - name: PJ:PierDer
+      parentName: PJ:Root
+      position: {x: -0.3253079, y: 0, z: -7.105427e-17}
+      rotation: {x: -0.23198077, y: -0.34201986, z: -0.081228, w: -0.9069782}
+      scale: {x: 1.0000008, y: 1.0000004, z: 1.0000005}
+    - name: PJ:Pie1Der
+      parentName: PJ:PierDer
+      position: {x: -0.15271601, y: -0.0361869, z: -0.022968968}
+      rotation: {x: 0.39710054, y: 0.56722677, z: -0.5825196, w: -0.4257181}
+      scale: {x: 1.0000001, y: 0.9999999, z: 0.99999964}
+    - name: PJ:Pie2Der
+      parentName: PJ:Pie1Der
+      position: {x: 0.11273752, y: 0.020636491, z: 0.12168784}
+      rotation: {x: -0.91184837, y: -0.19443156, z: 0.25641513, w: 0.2549123}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: PJ:Pie3Der
+      parentName: PJ:Pie2Der
+      position: {x: -0.03990833, y: -0.07175722, z: -0.08755338}
+      rotation: {x: -0.0011783092, y: 0.00028859818, z: -0.000047355883, w: 0.9999992}
+      scale: {x: 0.99999976, y: 1.0000001, z: 1.0000002}
+    - name: PJ:Cadera1
+      parentName: PJ:Root
+      position: {x: 0.22578293, y: 0.09536845, z: -0.16924827}
+      rotation: {x: -0.34811404, y: 0.2367583, z: -0.90245295, w: 0.09132763}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: PJ:Cadera2
+      parentName: PJ:Cadera1
+      position: {x: -0.42100295, y: -8.8817837e-17, z: -2.842171e-16}
+      rotation: {x: 0.00028968602, y: -0.006529213, z: 0.04432866, w: -0.99899566}
+      scale: {x: 1.0000004, y: 1, z: 1.0000002}
+    - name: PJ:Cabeza1
+      parentName: PJ:Cadera2
+      position: {x: -0.40720987, y: -5.3290704e-17, z: 2.9790058e-15}
+      rotation: {x: 0.000000026164344, y: 0.005434588, z: -0.000000054155493, w: -0.9999853}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000005}
+    - name: PJ:Braz1Der
+      parentName: PJ:Cadera2
+      position: {x: -0.06504775, y: -0.2990068, z: -0.28962836}
+      rotation: {x: -0.0342942, y: 0.7317257, z: -0.036917243, w: -0.6797343}
+      scale: {x: 1, y: 1.0000004, z: 0.99999976}
+    - name: PJ:Braz2Der
+      parentName: PJ:Braz1Der
+      position: {x: -0.36117962, y: 0.000000015341762, z: 0.0000018895132}
+      rotation: {x: -0.0066303066, y: 0.051455867, z: 0.06563135, w: 0.9964943}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: PJ:Braz3Der
+      parentName: PJ:Braz2Der
+      position: {x: -0.30135378, y: -0.00022454122, z: -0.018724114}
+      rotation: {x: 0.000000052671002, y: -0.052658696, z: -0.000000051536418, w: 0.9986126}
+      scale: {x: 0.9999999, y: 1, z: 1.0000002}
+    - name: PJ:MuDer
+      parentName: PJ:Braz3Der
+      position: {x: -0.22657315, y: 0.0000001211396, z: 0.009599144}
+      rotation: {x: -0.000000041136946, y: 0.030029787, z: 0.000000079079264, w: 0.99954903}
+      scale: {x: 1.0000002, y: 0.9999999, z: 1.0000002}
+    - name: PJ:Ma1Der
+      parentName: PJ:MuDer
+      position: {x: -0.26116666, y: -7.105427e-16, z: -0.019218963}
+      rotation: {x: -0, y: -0, z: -1.3322673e-15, w: 1}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: PJ:Ma2Der
+      parentName: PJ:MuDer
+      position: {x: -0.1518554, y: -4.2632563e-16, z: -0.1239795}
+      rotation: {x: -0, y: -0, z: -1.3322673e-15, w: 1}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: PJ:Braz1Izq
+      parentName: PJ:Cadera2
+      position: {x: -0.0073638516, y: 0.23114495, z: 0.35540983}
+      rotation: {x: 0.7317256, y: 0.034294218, z: 0.67973435, w: -0.03691723}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: PJ:Braz2Izq
+      parentName: PJ:Braz1Izq
+      position: {x: 0.36118194, y: -0.000000039802735, z: 0.0000020776927}
+      rotation: {x: 0.006766593, y: 0.027044702, z: -0.068128146, w: 0.99728703}
+      scale: {x: 1, y: 1.0000002, z: 1.0000004}
+    - name: PJ:Braz3Izq
+      parentName: PJ:Braz2Izq
+      position: {x: 0.3013577, y: 0.0002245956, z: 0.018729534}
+      rotation: {x: 0.00000005420353, y: -0.052658536, z: -0.000000016134948, w: 0.9986126}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: PJ:MuIzq
+      parentName: PJ:Braz3Izq
+      position: {x: 0.22656776, y: 0.00000003173106, z: -0.0095996335}
+      rotation: {x: -0.000000080686995, y: 0.030029608, z: 0.000000015329483, w: 0.9995491}
+      scale: {x: 1.0000004, y: 1.000001, z: 1.0000004}
+    - name: PJ:Ma1Izq
+      parentName: PJ:MuIzq
+      position: {x: 0.2611688, y: -0.00000001351512, z: 0.019220488}
+      rotation: {x: -0, y: -0, z: 2.2204458e-16, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: PJ:Ma2Izq
+      parentName: PJ:MuIzq
+      position: {x: 0.15185434, y: -0.000000038570754, z: 0.12397312}
+      rotation: {x: -0, y: -0, z: 2.2204458e-16, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: PJ:PierIzq
+      parentName: PJ:Root
+      position: {x: -0.040803723, y: -0.15820602, z: 0.2807647}
+      rotation: {x: -0.3482356, y: 0.2354915, z: -0.9037283, w: 0.080937274}
+      scale: {x: 1.0000005, y: 1.0000001, z: 1.0000004}
+    - name: PJ:Pie1Izq
+      parentName: PJ:PierIzq
+      position: {x: 0.15271568, y: 0.03618687, z: 0.02296971}
+      rotation: {x: 0.38856244, y: 0.5704105, z: -0.58753574, w: -0.42243683}
+      scale: {x: 1.000001, y: 1.0000006, z: 1.0000004}
+    - name: PJ:Pie2Izq
+      parentName: PJ:Pie1Izq
+      position: {x: -0.11273752, y: -0.020636, z: -0.12168784}
+      rotation: {x: 0.15924652, y: 0.10177967, z: 0.9818017, w: -0.018628031}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000007}
+    - name: PJ:Pie3Izq
+      parentName: PJ:Pie2Izq
+      position: {x: -0.20920907, y: -0.026914615, z: -0.18846017}
+      rotation: {x: -0.00076251145, y: 0.00066033506, z: 0.0001673191, w: 0.99999946}
+      scale: {x: 1.0000006, y: 1.0000006, z: 1.0000006}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: PJ:Root
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
